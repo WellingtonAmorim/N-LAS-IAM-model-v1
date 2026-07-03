@@ -1,0 +1,9 @@
+# R session artifacts
+.Rhistory
+.RData
+.Rproj.user/
+
+# Generated outputs (reproducible by running the scripts;
+# remove these lines if you prefer to commit the figures)
+*.tiff
+comparacao_GE1/
